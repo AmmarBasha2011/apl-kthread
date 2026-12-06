@@ -1,0 +1,20 @@
+{
+  "name": "kthread",
+  "package": "kthread",
+  "version": "1.0.0",
+  "title": "مكتبة kthread — مكتبة kthread للغة APL للغة APL",
+  "description": "مكتبة kthread للغة APL. كلمات عربية للغة APL تلف حزمة kthread.",
+  "entry": "kthread_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "kthread"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "kthread"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-kthread"
+}
