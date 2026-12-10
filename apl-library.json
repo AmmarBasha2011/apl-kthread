@@ -3,7 +3,7 @@
  "package": "kthread",
  "version": "1.0.0",
  "title": "مكتبة kthread للغة APL",
- "description": "مكتبة kthread للغة APL. كلمات عربية للغة APL تلف حزمة kthread.",
+ "description": "خيوط قابلة للإيقاف في بايثون بأسماء عربية: الإنهاء ورفع الاستثناءات.",
  "entry": "kthread_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
